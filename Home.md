@@ -2,9 +2,9 @@
 
 Adicionalmente, dejamos aquí las especificaciones técnicas de nuestro proyecto durante su desarrollo para que pueda ser ejecutado correctamente por cualquier usuario:
 
-AVD usado en Android Studio: Pixel 6a 33
-Nivel de API utilizada: API 34 (UpsideDownCake)
-SDK de compilación (compileSDK): 34
-SDK objetivo (targetSDK): 34
-SDK mínimo (minSDK): 26
-Versión AGP (Android Gradle Plugin): 8.1.2
+* **AVD usado en Android Studio**: Pixel 6a 33
+* **Nivel de API utilizada**: API 34 (_UpsideDownCake_)
+* **SDK de compilación (_compileSDK_)**: 34
+* **SDK objetivo (_targetSDK_)**: 34
+* **SDK mínimo (_minSDK_)**: 26
+* **Versión AGP (Android Gradle Plugin)**: 8.1.2
