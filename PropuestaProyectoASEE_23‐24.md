@@ -7,7 +7,7 @@
 * [Mockup](https://github.com/AdrianUEx/Fruticion2.0/wiki/PropuestaProyectoASEE_23%E2%80%9024#mockup)
 * [Decisiones tomadas](https://github.com/AdrianUEx/Fruticion2.0/wiki/PropuestaProyectoASEE_23%E2%80%9024#decisiones-tomadas)
 * [Estructura de directorios del proyecto](https://github.com/UniExtremadura/gps-project-ea02/wiki/PropuestaProyectoASEE_23%E2%80%9024#estructura-de-directorios-del-proyecto)
-* [Diagrama de módulos](https://github.com/UniExtremadura/gps-project-ea02/wiki/PropuestaProyectoASEE_23%E2%80%9024#diagrama-de-m%C3%B3dulos)
+* [Diagrama de módulos](https://github.com/AdrianUEx/Fruticion2.0/wiki/PropuestaProyectoASEE_23%E2%80%9024#estructura-de-directorios-del-proyecto)
 * [Componentes principales](https://github.com/UniExtremadura/gps-project-ea02/wiki/PropuestaProyectoASEE_23%E2%80%9024#componentes-principales)
 * [Problemas encontrados](https://github.com/UniExtremadura/gps-project-ea02/wiki/PropuestaProyectoASEE_23%E2%80%9024#problemas-encontrados)
 * [Principales características del proyecto final](https://github.com/UniExtremadura/gps-project-ea02/wiki/PropuestaProyectoASEE_23%E2%80%9024#principales-caracter%C3%ADsticas-del-proyecto-final)
