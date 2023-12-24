@@ -553,4 +553,10 @@ Como conclusión, podemos afirmar que estamos satisfechos con el desarrollo de n
 
 [⬆️ Volver al índice](https://github.com/UniExtremadura/gps-project-ea02/wiki/PropuestaProyectoASEE_23%E2%80%9024#%C3%ADndice)
 
+# Desarrollo después de la asignatura
+## Frutición 1.0.0
+Después de superar con éxito ASEE con una nota de 9 en el proyecto, se puede decir que dicha versión de la aplicación es la 1.0.0 debido a que cuenta con todas las funcionalidades planificadas para llevar a cabo su cometido después de pasar por la refactorización para que admitiese el patrón Repository, el ViewModel y el AppContainer.
+
+A partir de aquí, el objetivo es seguir experimentando con la aplicación realizando cambios e incorporando nuevos elementos por el hecho de aprender más y consolidar conocimientos adquiridos durante el desarrollo de la asignatura.
+
 
