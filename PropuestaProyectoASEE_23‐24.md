@@ -151,6 +151,7 @@ En la interfaz se incluyen los siguientes patrones:
 * **Listas de Desplazamiento Vertical**: se emplean varias listas a lo largo de la aplicación para mostrar distintos conjuntos de frutas, como puede ser la lista de Favoritos o la lista de ingesta diaria.
 
 * **Barra de herramientas**: una barra de herramientas superior permite realizar filtrados al usuario y acceder a la pantalla de información de la aplicación.
+* **Pestañas**: un patrón de pestañas permite al usuario acceder a las distintas pantallas de la sección de "Ingesta", tanto diaria como semanal.
 
 [⬆️ Volver al índice](https://github.com/AdrianUEx/Fruticion2.0/wiki/PropuestaProyectoASEE_23%E2%80%9024#%C3%ADndice)
 
