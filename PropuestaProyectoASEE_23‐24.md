@@ -40,37 +40,37 @@ Hemos decidido llamar a nuestra aplicación Android “**Frutición**” debido 
 # Casos de Uso
 ## Índice de Casos de Uso
 
-* [**Caso de Uso 01:**](https://github.com/UniExtremadura/gps-project-ea02/wiki/PropuestaProyectoASEE_23%E2%80%9024#cu01---crear-usuario) Crear usuario 
+* [**Caso de Uso 01:**](https://github.com/AdrianUEx/Fruticion2.0/wiki/PropuestaProyectoASEE_23%E2%80%9024#cu01---crear-usuario) Crear usuario 
 
-* [**Caso de Uso 02:**](https://github.com/UniExtremadura/gps-project-ea02/wiki/PropuestaProyectoASEE_23%E2%80%9024#cu02--eliminar-usuario) Eliminar usuario 
+* [**Caso de Uso 02:**](https://github.com/AdrianUEx/Fruticion2.0/wiki/PropuestaProyectoASEE_23%E2%80%9024#cu02--eliminar-usuario) Eliminar usuario 
 
-* [**Caso de Uso 03:**](https://github.com/UniExtremadura/gps-project-ea02/wiki/PropuestaProyectoASEE_23%E2%80%9024#cu03--pantalla-perfil-de-usuario) Pantalla “Perfil de usuario” 
+* [**Caso de Uso 03:**](https://github.com/AdrianUEx/Fruticion2.0/wiki/PropuestaProyectoASEE_23%E2%80%9024#cu03--pantalla-perfil-de-usuario) Pantalla “Perfil de usuario” 
 
-* [**Caso de Uso 04:**](https://github.com/UniExtremadura/gps-project-ea02/wiki/PropuestaProyectoASEE_23%E2%80%9024#cu04--pantalla-detalle-de-una-fruta) Pantalla de detalle de una fruta 
+* [**Caso de Uso 04:**](https://github.com/AdrianUEx/Fruticion2.0/wiki/PropuestaProyectoASEE_23%E2%80%9024#cu04--pantalla-detalle-de-una-fruta) Pantalla de detalle de una fruta 
 
-* [**Caso de Uso 05:**](https://github.com/UniExtremadura/gps-project-ea02/wiki/PropuestaProyectoASEE_23%E2%80%9024#cu05--marcar-como-favorita) Marcar como favorita 
+* [**Caso de Uso 05:**](https://github.com/AdrianUEx/Fruticion2.0/wiki/PropuestaProyectoASEE_23%E2%80%9024#cu05--marcar-como-favorita) Marcar como favorita 
 
-* [**Caso de Uso 06:**](https://github.com/UniExtremadura/gps-project-ea02/wiki/PropuestaProyectoASEE_23%E2%80%9024#cu06--desmarcar-como-favorita) Desmarcar como favorita 
+* [**Caso de Uso 06:**](https://github.com/AdrianUEx/Fruticion2.0/wiki/PropuestaProyectoASEE_23%E2%80%9024#cu06--desmarcar-como-favorita) Desmarcar como favorita 
 
-* [**Caso de Uso 07:**](https://github.com/UniExtremadura/gps-project-ea02/wiki/PropuestaProyectoASEE_23%E2%80%9024#cu07--consultar-frutas-favoritas) Consultar fruta favoritos 
+* [**Caso de Uso 07:**](https://github.com/AdrianUEx/Fruticion2.0/wiki/PropuestaProyectoASEE_23%E2%80%9024#cu07--consultar-frutas-favoritas) Consultar fruta favoritos 
 
-* [**Caso de Uso 08:**](https://github.com/UniExtremadura/gps-project-ea02/wiki/PropuestaProyectoASEE_23%E2%80%9024#cu08--pantalla-info-de-la-app) Pantalla “Info” de la App 
+* [**Caso de Uso 08:**](https://github.com/AdrianUEx/Fruticion2.0/wiki/PropuestaProyectoASEE_23%E2%80%9024#cu08--pantalla-info-de-la-app) Pantalla “Info” de la App 
 
-* [**Caso de Uso 09:**](https://github.com/UniExtremadura/gps-project-ea02/wiki/PropuestaProyectoASEE_23%E2%80%9024#cu09--iniciar-sesi%C3%B3n) Iniciar sesión 
+* [**Caso de Uso 09:**](https://github.com/AdrianUEx/Fruticion2.0/wiki/PropuestaProyectoASEE_23%E2%80%9024#cu09--iniciar-sesi%C3%B3n) Iniciar sesión 
 
-* [**Caso de Uso 10:**](https://github.com/UniExtremadura/gps-project-ea02/wiki/PropuestaProyectoASEE_23%E2%80%9024#cu10--cerrar-sesi%C3%B3n) Cerrar sesión 
+* [**Caso de Uso 10:**](https://github.com/AdrianUEx/Fruticion2.0/wiki/PropuestaProyectoASEE_23%E2%80%9024#cu10--cerrar-sesi%C3%B3n) Cerrar sesión 
 
-* [**Caso de Uso 11:**](https://github.com/UniExtremadura/gps-project-ea02/wiki/PropuestaProyectoASEE_23%E2%80%9024#cu11--b%C3%BAsqueda-de-fruta) Búsqueda de fruta  
+* [**Caso de Uso 11:**](https://github.com/AdrianUEx/Fruticion2.0/wiki/PropuestaProyectoASEE_23%E2%80%9024#cu11--b%C3%BAsqueda-de-fruta) Búsqueda de fruta  
 
-* [**Caso de Uso 12:**](https://github.com/UniExtremadura/gps-project-ea02/wiki/PropuestaProyectoASEE_23%E2%80%9024#cu12--modificar-datos-usuario) Modificar datos usuario 
+* [**Caso de Uso 12:**](https://github.com/AdrianUEx/Fruticion2.0/wiki/PropuestaProyectoASEE_23%E2%80%9024#cu12--modificar-datos-usuario) Modificar datos usuario 
 
-* [**Caso de Uso 13:**](https://github.com/UniExtremadura/gps-project-ea02/wiki/PropuestaProyectoASEE_23%E2%80%9024#cu13--registro-diario-de-ingesta-de-frutas) Registro diario de ingesta de frutas
+* [**Caso de Uso 13:**](https://github.com/AdrianUEx/Fruticion2.0/wiki/PropuestaProyectoASEE_23%E2%80%9024#cu13--registro-diario-de-ingesta-de-frutas) Registro diario de ingesta de frutas
 
-* [**Caso de Uso 14:**](https://github.com/UniExtremadura/gps-project-ea02/wiki/PropuestaProyectoASEE_23%E2%80%9024#cu14---registro-semanal-de-ingesta-de-frutas) Registro semanal de ingesta de frutas
+* [**Caso de Uso 14:**](https://github.com/AdrianUEx/Fruticion2.0/wiki/PropuestaProyectoASEE_23%E2%80%9024#cu14---registro-semanal-de-ingesta-de-frutas) Registro semanal de ingesta de frutas
 
-* [**Caso de Uso 15:**](https://github.com/UniExtremadura/gps-project-ea02/wiki/PropuestaProyectoASEE_23%E2%80%9024#cu15---creaci%C3%B3n-de-recordatorios-para-el-usuario) Creación de recordatorios para el usuario
+* [**Caso de Uso 15:**](https://github.com/AdrianUEx/Fruticion2.0/wiki/PropuestaProyectoASEE_23%E2%80%9024#cu15---creaci%C3%B3n-de-recordatorios-para-el-usuario) Creación de recordatorios para el usuario
 
-* [**Caso de Uso 16:**](https://github.com/UniExtremadura/gps-project-ea02/wiki/PropuestaProyectoASEE_23%E2%80%9024#cu16---adici%C3%B3n-de-im%C3%A1genes-a-la-pantalla-de-detalles-de-una-fruta) Adición de imágenes a la pantalla de Detalles de una fruta
+* [**Caso de Uso 16:**](https://github.com/AdrianUEx/Fruticion2.0/wiki/PropuestaProyectoASEE_23%E2%80%9024#cu16---adici%C3%B3n-de-im%C3%A1genes-a-la-pantalla-de-detalles-de-una-fruta) Adición de imágenes a la pantalla de Detalles de una fruta
 
 ## Descripciones de los Casos de Uso: 
 
