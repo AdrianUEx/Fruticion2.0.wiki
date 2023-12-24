@@ -561,4 +561,21 @@ Después de superar con éxito ASEE con una nota de 9 en el proyecto, se puede d
 
 A partir de aquí, el objetivo es seguir experimentando con la aplicación realizando cambios e incorporando nuevos elementos por el hecho de aprender más y consolidar conocimientos adquiridos durante el desarrollo de la asignatura.
 
+## Frutición 1.0.1
+En esta versión se ha implementado _FruitDetailDataMapper_, un _DataMapper_ para guardar las frutas que se seleccionan en la pantalla Home y de Favoritos para acceder a sus detalles. De esta forma se ha modificado el código del _DetailViewModel_ para que busque primero en el _DataMapper_ en lugar de en la base de datos.
+
+En el caso de que no hubiera dicha fruta en el _DataMapper_, se realizaría la consulta contra la base de datos y se insertaría dicha fruta en el _DataMapper_, además de devolverse a la vista para que mostrase los datos.
+
+También se incluyó la instancia del _DataMapper_ en el contenedor de aplicaciones _AppContainer_ para que se invocase automáticamente cuando la aplicación se iniciase.
+Los datos de este _DataMapper_ se eliminan cuando el usuario cierra sesión o cierra la aplicación (la aplicación muere). De esta forma se descarga la memoria incluso cuando no se sale de la aplicación.
+
+Gracias al uso de este _DataMapper_ se ha detectado un descenso del tiempo de carga de los elementos que ronda el 300%. Según se ha observado, la primera vez que se accede al detalle de una fruta cuando se inicia la sesión, Room tarda un tiempo considerable -entre 11ms y 26ms- en recuperar la información,. pero luego después solo tarda unos 2-3 milisegundos en recuperar una fruta por primera vez desde la base de datos. 
+
+Con el uso del _DataMapper_ ese tiempo se reduce por debajo de 1 milisegundo en los siguientes accesos a dicha fruta, llegando a 1 milisegundo en muy reducidos casos.
+
+Otro cambio introducido en esta versión ha sido el traslado de la carga del mapa de imágenes desde _LoginActivity_ al contenedor de aplicaciones _AppContainer_, de forma que esté disponible de manera automática en cualquier sesión de usuario sin esperar a que el Login sea correcto.
+
+Otro cambio ha sido la adición de una condición en _SearchFragment_ que impida que se carguen datos defectuosos en la base de datos, es decir, datos vacíos recuperados al realizar la petición a la API remota. De esta forma, aunque no se recupere nada, no se introducirá a la base de datos, y se devolverá a la vista la información sobre las frutas que exista en base de datos de manera normal, con lo que la aplicación seguirá funcionando con su comportamiento habitual.
+
+
 [⬆️ Volver al índice](https://github.com/AdrianUEx/Fruticion2.0/wiki/PropuestaProyectoASEE_23%E2%80%9024#%C3%ADndice)
