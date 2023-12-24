@@ -2,7 +2,7 @@
 # Índice
 * [Descripción de la idea](https://github.com/AdrianUEx/Fruticion2.0/wiki/PropuestaProyectoASEE_23%E2%80%9024#descripci%C3%B3n-de-la-idea)
 * [Casos de Uso](https://github.com/AdrianUEx/Fruticion2.0/wiki/PropuestaProyectoASEE_23%E2%80%9024#casos-de-uso)
-* [Patrones de navegación](https://github.com/UniExtremadura/gps-project-ea02/wiki/PropuestaProyectoASEE_23%E2%80%9024#patrones-de-navegaci%C3%B3n)
+* [Patrones de navegación](https://github.com/AdrianUEx/Fruticion2.0/wiki/PropuestaProyectoASEE_23%E2%80%9024#patrones-de-navegaci%C3%B3n)
 * [Diagrama de navegación](https://github.com/AdrianUEx/Fruticion2.0/wiki/PropuestaProyectoASEE_23%E2%80%9024#diagrama-de-navegaci%C3%B3n)
 * [Mockup](https://github.com/UniExtremadura/gps-project-ea02/wiki/PropuestaProyectoASEE_23%E2%80%9024#mockup)
 * [Decisiones tomadas](https://github.com/UniExtremadura/gps-project-ea02/wiki/PropuestaProyectoASEE_23%E2%80%9024#decisiones-tomadas)
