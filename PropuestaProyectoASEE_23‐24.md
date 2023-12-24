@@ -9,7 +9,7 @@
 * [Estructura de directorios del proyecto](https://github.com/AdrianUEx/Fruticion2.0/wiki/PropuestaProyectoASEE_23%E2%80%9024#estructura-de-directorios-del-proyecto)
 * [Diagrama de módulos](https://github.com/AdrianUEx/Fruticion2.0/wiki/PropuestaProyectoASEE_23%E2%80%9024#diagrama-de-m%C3%B3dulos)
 * [Componentes principales](https://github.com/UniExtremadura/gps-project-ea02/wiki/PropuestaProyectoASEE_23%E2%80%9024#componentes-principales)
-* [Problemas encontrados](https://github.com/UniExtremadura/gps-project-ea02/wiki/PropuestaProyectoASEE_23%E2%80%9024#problemas-encontrados)
+* [Problemas encontrados](https://github.com/AdrianUEx/Fruticion2.0/wiki/PropuestaProyectoASEE_23%E2%80%9024#problemas-encontrados)
 * [Principales características del proyecto final](https://github.com/UniExtremadura/gps-project-ea02/wiki/PropuestaProyectoASEE_23%E2%80%9024#principales-caracter%C3%ADsticas-del-proyecto-final)
 * [Arquitectura base de la aplicación](https://github.com/UniExtremadura/gps-project-ea02/wiki/PropuestaProyectoASEE_23%E2%80%9024#arquitectura-base-de-la-aplicaci%C3%B3n)
 * [Reflexión sobre el trabajo realizado en la asignatura](https://github.com/UniExtremadura/gps-project-ea02/wiki/PropuestaProyectoASEE_23%E2%80%9024#reflexi%C3%B3n-sobre-el-trabajo-realizado-en-la-asignatura)
