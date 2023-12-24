@@ -35,7 +35,7 @@ Por otro lado, las personas **mayores de 55** no suelen tener intención de cuid
 
 Hemos decidido llamar a nuestra aplicación Android “**Frutición**” debido a que nos pareció un nombre fresco, atractivo y que, además, sugiere que la aplicación se centra en la nutrición de los usuarios y los beneficios de las frutas. 
 
-[⬆️ Volver al índice](https://github.com/UniExtremadura/gps-project-ea02/wiki/PropuestaProyectoASEE_23%E2%80%9024#%C3%ADndice)
+[⬆️ Volver al índice](https://github.com/AdrianUEx/Fruticion2.0/wiki/PropuestaProyectoASEE_23%E2%80%9024#%C3%ADndice)
 
 # Casos de Uso
 ## Índice de Casos de Uso
@@ -140,7 +140,7 @@ Como la API de [fruityvice](https://fruityvice.com/) no aporta ninguna imagen ju
 
 Estas imágenes en la versión actual no se corresponden siempre con la fruta, sino que se corresponden con el orden al que pertenece.
 
-[⬆️ Volver al índice](https://github.com/UniExtremadura/gps-project-ea02/wiki/PropuestaProyectoASEE_23%E2%80%9024#%C3%ADndice)
+[⬆️ Volver al índice](https://github.com/AdrianUEx/Fruticion2.0/wiki/PropuestaProyectoASEE_23%E2%80%9024#%C3%ADndice)
 
 # Patrones de navegación
 
@@ -152,21 +152,21 @@ En la interfaz se incluyen los siguientes patrones:
 
 * **Barra de herramientas**: una barra de herramientas superior permite realizar filtrados al usuario y acceder a la pantalla de información de la aplicación.
 
-[⬆️ Volver al índice](https://github.com/UniExtremadura/gps-project-ea02/wiki/PropuestaProyectoASEE_23%E2%80%9024#%C3%ADndice)
+[⬆️ Volver al índice](https://github.com/AdrianUEx/Fruticion2.0/wiki/PropuestaProyectoASEE_23%E2%80%9024#%C3%ADndice)
 
 # Diagrama de navegación
 Excluyendo las pantallas de inicio de sesión y registro, el diagrama resultante de la propuesta inicial se presenta a continuación:
 
 ![Diagrama](https://github.com/UniExtremadura/gps-project-ea02/blob/main/imagenes_wiki/diagrama.png)
 
-[⬆️ Volver al índice](https://github.com/UniExtremadura/gps-project-ea02/wiki/PropuestaProyectoASEE_23%E2%80%9024#%C3%ADndice)
+[⬆️ Volver al índice](https://github.com/AdrianUEx/Fruticion2.0/wiki/PropuestaProyectoASEE_23%E2%80%9024#%C3%ADndice)
 
 # Mockup
 En esta sección, se presenta un esquema que ilustra la forma en que se llevaría a cabo la navegación entre las diversas pantallas que se muestran en el Mock-Up.
 
 ![Mock-UP](https://github.com/UniExtremadura/gps-project-ea02/blob/main/imagenes_wiki/mockup.png)
 
-[⬆️ Volver al índice](https://github.com/UniExtremadura/gps-project-ea02/wiki/PropuestaProyectoASEE_23%E2%80%9024#%C3%ADndice)
+[⬆️ Volver al índice](https://github.com/AdrianUEx/Fruticion2.0/wiki/PropuestaProyectoASEE_23%E2%80%9024#%C3%ADndice)
 
 ## Pantallas
 ### Registro y Login
@@ -229,7 +229,7 @@ En esta pantalla, puedes personalizar las configuraciones de la aplicación de a
 
 La pantalla de **Información** proporciona detalles sobre la aplicación y sus creadores. Aquí, se puede obtener una visión completa de la aplicación, incluyendo su propósito y funcionalidades clave.
 
-[⬆️ Volver al índice](https://github.com/UniExtremadura/gps-project-ea02/wiki/PropuestaProyectoASEE_23%E2%80%9024#%C3%ADndice)
+[⬆️ Volver al índice](https://github.com/AdrianUEx/Fruticion2.0/wiki/PropuestaProyectoASEE_23%E2%80%9024#%C3%ADndice)
 
 # Decisiones tomadas
 ## Elección de la API
@@ -292,19 +292,19 @@ De esta forma, la API se invoca solo la primera vez que se inicia sesión en la 
 Una hora es un periodo extenso para usar la aplicación, por lo que el usuario generalmente no llegará a tanto, reduciendo potencialmente las llamadas a la API a 1, de forma que también se reduce el tiempo de carga de la lista de frutas de _SearchFragment_, tal y como se expone en el punto anterior.
 
 
-[⬆️ Volver al índice](https://github.com/UniExtremadura/gps-project-ea02/wiki/PropuestaProyectoASEE_23%E2%80%9024#%C3%ADndice)
+[⬆️ Volver al índice](https://github.com/AdrianUEx/Fruticion2.0/wiki/PropuestaProyectoASEE_23%E2%80%9024#%C3%ADndice)
 
 # Estructura de directorios del proyecto
 
 ![Esquema de directorios](https://github.com/UniExtremadura/gps-project-ea02/blob/main/imagenes_wiki/EsquemaDirectorios.png)
 
-[⬆️ Volver al índice](https://github.com/UniExtremadura/gps-project-ea02/wiki/PropuestaProyectoASEE_23%E2%80%9024#%C3%ADndice)
+[⬆️ Volver al índice](https://github.com/AdrianUEx/Fruticion2.0/wiki/PropuestaProyectoASEE_23%E2%80%9024#%C3%ADndice)
 
 # Diagrama de módulos
 
 ![Diagrama de modulos](https://github.com/UniExtremadura/gps-project-ea02/blob/main/imagenes_wiki/DiagramaModulos.png)
 
-[⬆️ Volver al índice](https://github.com/UniExtremadura/gps-project-ea02/wiki/PropuestaProyectoASEE_23%E2%80%9024#%C3%ADndice)
+[⬆️ Volver al índice](https://github.com/AdrianUEx/Fruticion2.0/wiki/PropuestaProyectoASEE_23%E2%80%9024#%C3%ADndice)
 
 ## Componentes principales
 
@@ -394,7 +394,7 @@ Aparte de eso, esta clase cuenta también con los métodos que necesita para man
 Inicializando la instancia de esta clase en un _companion object_ permite que esté disponible para toda la aplicación.
 
 
-[⬆️ Volver al índice](https://github.com/UniExtremadura/gps-project-ea02/wiki/PropuestaProyectoASEE_23%E2%80%9024#%C3%ADndice)
+[⬆️ Volver al índice](https://github.com/AdrianUEx/Fruticion2.0/wiki/PropuestaProyectoASEE_23%E2%80%9024#%C3%ADndice)
 
 # Problemas encontrados
 
@@ -494,7 +494,7 @@ Se intentó llevar a cabo modificaciones en la wiki para que el texto tuviera la
 
 Tras preguntar a _ChatGPT_ intentamos utilizar un documento CSS (_Cascading Style Sheet_) para introducir reglas que permitieran lograr este objetivo ya que **_Markdown_** (el modo de edición habitual de GitHub) se apoya fuertemente en HTML, pero tampoco dio resultado, por lo que finalmente desistimos. 
 
-[⬆️ Volver al índice](https://github.com/UniExtremadura/gps-project-ea02/wiki/PropuestaProyectoASEE_23%E2%80%9024#%C3%ADndice)
+[⬆️ Volver al índice](https://github.com/AdrianUEx/Fruticion2.0/wiki/PropuestaProyectoASEE_23%E2%80%9024#%C3%ADndice)
 
 # Principales características del proyecto final
 
@@ -528,13 +528,13 @@ Volviendo brevemente a las listas de _RecyclerView_, hemos tenido cuidado de opt
 
 Por último, nuestra aplicación está disponible en su versión actual (Diciembre de 2023) en **dos idiomas**: español e inglés. Si el usuario cambia el idioma de su dispositivo, la aplicación se readaptará automáticamente a dicho idioma (si está soportado).
 
-[⬆️ Volver al índice](https://github.com/UniExtremadura/gps-project-ea02/wiki/PropuestaProyectoASEE_23%E2%80%9024#%C3%ADndice)
+[⬆️ Volver al índice](https://github.com/AdrianUEx/Fruticion2.0/wiki/PropuestaProyectoASEE_23%E2%80%9024#%C3%ADndice)
 
 # Arquitectura base de la aplicación
 
 ![Arquitectura Base Fruticion ASEE](https://github.com/UniExtremadura/gps-project-ea02/blob/main/imagenes_wiki/Arquitectura_%20Base_Fruticion.png)
 
-[⬆️ Volver al índice](https://github.com/UniExtremadura/gps-project-ea02/wiki/PropuestaProyectoASEE_23%E2%80%9024#%C3%ADndice)
+[⬆️ Volver al índice](https://github.com/AdrianUEx/Fruticion2.0/wiki/PropuestaProyectoASEE_23%E2%80%9024#%C3%ADndice)
 
 # Reflexión sobre el trabajo realizado en la asignatura
 
@@ -552,7 +552,7 @@ Es cierto que la curva de aprendizaje es considerablemente más marcada que con 
 
 Como conclusión, podemos afirmar que estamos satisfechos con el desarrollo de nuestra aplicación a lo largo de este semestre, ya que es una aplicación funcional, que cumple con los objetivos establecidos, con cierta "utilidad" fuera de los límites de la asignatura, que funciona de manera robusta y fiable, y a la que le hemos puesto mucho cariño durante su desarrollo.
 
-[⬆️ Volver al índice](https://github.com/UniExtremadura/gps-project-ea02/wiki/PropuestaProyectoASEE_23%E2%80%9024#%C3%ADndice)
+[⬆️ Volver al índice](https://github.com/AdrianUEx/Fruticion2.0/wiki/PropuestaProyectoASEE_23%E2%80%9024#%C3%ADndice)
 
 # Desarrollo después de la asignatura
 ## Frutición 1.0.0
@@ -560,4 +560,4 @@ Después de superar con éxito ASEE con una nota de 9 en el proyecto, se puede d
 
 A partir de aquí, el objetivo es seguir experimentando con la aplicación realizando cambios e incorporando nuevos elementos por el hecho de aprender más y consolidar conocimientos adquiridos durante el desarrollo de la asignatura.
 
-
+[⬆️ Volver al índice](https://github.com/AdrianUEx/Fruticion2.0/wiki/PropuestaProyectoASEE_23%E2%80%9024#%C3%ADndice)
