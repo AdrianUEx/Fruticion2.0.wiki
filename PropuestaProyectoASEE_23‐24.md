@@ -577,5 +577,10 @@ Otro cambio introducido en esta versión ha sido el traslado de la carga del map
 
 Otro cambio ha sido la adición de una condición en _SearchFragment_ que impida que se carguen datos defectuosos en la base de datos, es decir, datos vacíos recuperados al realizar la petición a la API remota. De esta forma, aunque no se recupere nada, no se introducirá a la base de datos, y se devolverá a la vista la información sobre las frutas que exista en base de datos de manera normal, con lo que la aplicación seguirá funcionando con su comportamiento habitual.
 
+## Frutición 1.0.2
+* Se han añadido nuevos reajustes para la accesibilidad, como cambiar determinados Strings o añadir textos alternativos.
+
+* Se ha cambiado DetailFragment para que incluya un _ScrollView_ a fin de solventar el problema de la superposición de elementos. 
+Con una pantalla de 6.0" todos los elementos deberían de aparecer de forma normal, pero con una pantalla de menor tamaño muchos elementos de la pantalla no aparecían ya que no se reescalaban correctamente (probado en dispositivos físicos y en AVD _Pixel 3_ de 5,5"). Con la adición de un _ScrollView_ los elementos siguen sin reescalar, pero el usuario tiene acceso a ellos igualmente al deslizar la pantalla en vertical.
 
 [⬆️ Volver al índice](https://github.com/AdrianUEx/Fruticion2.0/wiki/PropuestaProyectoASEE_23%E2%80%9024#%C3%ADndice)
