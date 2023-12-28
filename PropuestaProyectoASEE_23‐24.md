@@ -18,6 +18,7 @@
   * [Frutición 1.0.1](https://github.com/AdrianUEx/Fruticion2.0/wiki/PropuestaProyectoASEE_23%E2%80%9024#frutici%C3%B3n-101)
   * [Frutición 1.0.2](https://github.com/AdrianUEx/Fruticion2.0/wiki/PropuestaProyectoASEE_23%E2%80%9024#frutici%C3%B3n-102)
   * [Frutición 1.0.3](https://github.com/AdrianUEx/Fruticion2.0/wiki/PropuestaProyectoASEE_23%E2%80%9024#frutici%C3%B3n-103)
+  * [Frutición 1.0.4](https://github.com/AdrianUEx/Fruticion2.0/wiki/PropuestaProyectoASEE_23%E2%80%9024#frutici%C3%B3n-104)
 
 # Descripción de la idea 
 
@@ -597,6 +598,15 @@ Con una pantalla de 6.0" todos los elementos deberían de aparecer de forma norm
 Con una pantalla de 6.0" todos los elementos deberían de aparecer de forma normal, pero con una pantalla de menor tamaño muchos elementos de la pantalla no aparecían ya que no se reescalaban correctamente (probado en dispositivos físicos y en AVD _Pixel 3_ de 5,5"). Con la adición de un _ScrollView_ los elementos siguen sin reescalar, pero el usuario tiene acceso a ellos igualmente al deslizar la pantalla en vertical.
 
 * Se ha cambiado WeeklyIntakeFragment para que incluya un _ScrollView_ a fin de solventar el problema de la superposición de elementos. 
+Con una pantalla de 6.0" todos los elementos deberían de aparecer de forma normal, pero con una pantalla de menor tamaño muchos elementos de la pantalla no aparecían ya que no se reescalaban correctamente (probado en dispositivos físicos y en AVD _Pixel 3_ de 5,5"). Con la adición de un _ScrollView_ los elementos siguen sin reescalar, pero el usuario tiene acceso a ellos igualmente al deslizar la pantalla en vertical.
+
+## Frutición 1.0.4
+* Se han añadido nuevos reajustes para la accesibilidad, como cambiar determinados Strings, añadir textos alternativos o modificar las propiedades de algunos campos.
+
+* Se ha cambiado InfoFragment para que incluya un _ScrollView_ a fin de solventar el problema de la superposición de elementos. 
+Con una pantalla de 6.0" todos los elementos deberían de aparecer de forma normal, pero con una pantalla de menor tamaño muchos elementos de la pantalla no aparecían ya que no se reescalaban correctamente (probado en dispositivos físicos y en AVD _Pixel 3_ de 5,5"). Con la adición de un _ScrollView_ los elementos siguen sin reescalar, pero el usuario tiene acceso a ellos igualmente al deslizar la pantalla en vertical.
+
+* Se ha cambiado EditProfileFragment para que incluya un _ScrollView_ a fin de solventar el problema de la superposición de elementos. 
 Con una pantalla de 6.0" todos los elementos deberían de aparecer de forma normal, pero con una pantalla de menor tamaño muchos elementos de la pantalla no aparecían ya que no se reescalaban correctamente (probado en dispositivos físicos y en AVD _Pixel 3_ de 5,5"). Con la adición de un _ScrollView_ los elementos siguen sin reescalar, pero el usuario tiene acceso a ellos igualmente al deslizar la pantalla en vertical.
 
 [⬆️ Volver al índice](https://github.com/AdrianUEx/Fruticion2.0/wiki/PropuestaProyectoASEE_23%E2%80%9024#%C3%ADndice)
