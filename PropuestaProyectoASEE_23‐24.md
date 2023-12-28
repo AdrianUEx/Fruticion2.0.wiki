@@ -14,10 +14,10 @@
 * [Arquitectura base de la aplicación](https://github.com/AdrianUEx/Fruticion2.0/wiki/PropuestaProyectoASEE_23%E2%80%9024#arquitectura-base-de-la-aplicaci%C3%B3n)
 * [Reflexión sobre el trabajo realizado en la asignatura](https://github.com/AdrianUEx/Fruticion2.0/wiki/PropuestaProyectoASEE_23%E2%80%9024#reflexi%C3%B3n-sobre-el-trabajo-realizado-en-la-asignatura)
 * [Desarrollo después de la asignatura](https://github.com/AdrianUEx/Fruticion2.0/wiki/PropuestaProyectoASEE_23%E2%80%9024#desarrollo-despu%C3%A9s-de-la-asignatura)
-  * Frutición 1.0.0
-  * Frutición 1.0.1
-  * Frutición 1.0.2
-  * Frutición 1.0.3
+  * [Frutición 1.0.0](https://github.com/AdrianUEx/Fruticion2.0/wiki/PropuestaProyectoASEE_23%E2%80%9024#frutici%C3%B3n-100)
+  * [Frutición 1.0.1](https://github.com/AdrianUEx/Fruticion2.0/wiki/PropuestaProyectoASEE_23%E2%80%9024#frutici%C3%B3n-101)
+  * [Frutición 1.0.2](https://github.com/AdrianUEx/Fruticion2.0/wiki/PropuestaProyectoASEE_23%E2%80%9024#frutici%C3%B3n-102)
+  * [Frutición 1.0.3](https://github.com/AdrianUEx/Fruticion2.0/wiki/PropuestaProyectoASEE_23%E2%80%9024#frutici%C3%B3n-103)
 
 # Descripción de la idea 
 
