@@ -557,7 +557,7 @@ Como conclusión, podemos afirmar que estamos satisfechos con el desarrollo de n
 
 # Desarrollo después de la asignatura
 ## Frutición 1.0.0
-Después de superar con éxito ASEE con una nota de 9 en el proyecto, se puede decir que dicha versión de la aplicación es la 1.0.0 debido a que cuenta con todas las funcionalidades planificadas para llevar a cabo su cometido después de pasar por la refactorización para que admitiese el patrón Repository, el ViewModel y el AppContainer.
+Después de superar con éxito ASEE con una nota de 9 en el proyecto, se puede decir que dicha versión de la aplicación es la 1.0.0 debido a que cuenta con todas las funcionalidades planificadas para llevar a cabo su cometido después de pasar por la refactorización para que admitiese el patrón _Repository_, el _ViewModel_ y el contenedor de dependencias _AppContainer_.
 
 A partir de aquí, el objetivo es seguir experimentando con la aplicación realizando cambios e incorporando nuevos elementos por el hecho de aprender más y consolidar conocimientos adquiridos durante el desarrollo de la asignatura.
 
@@ -573,9 +573,9 @@ Gracias al uso de este _DataMapper_ se ha detectado un descenso del tiempo de ca
 
 Con el uso del _DataMapper_ ese tiempo se reduce por debajo de 1 milisegundo en los siguientes accesos a dicha fruta, llegando a 1 milisegundo en muy reducidos casos.
 
-Otro cambio introducido en esta versión ha sido el traslado de la carga del mapa de imágenes desde _LoginActivity_ al contenedor de aplicaciones _AppContainer_, de forma que esté disponible de manera automática en cualquier sesión de usuario sin esperar a que el Login sea correcto.
+* Traslado de la carga del mapa de imágenes desde _LoginActivity_ al contenedor de aplicaciones _AppContainer_, de forma que esté disponible de manera automática en cualquier sesión de usuario sin esperar a que el Login sea correcto.
 
-Otro cambio ha sido la adición de una condición en _SearchFragment_ que impida que se carguen datos defectuosos en la base de datos, es decir, datos vacíos recuperados al realizar la petición a la API remota. De esta forma, aunque no se recupere nada, no se introducirá a la base de datos, y se devolverá a la vista la información sobre las frutas que exista en base de datos de manera normal, con lo que la aplicación seguirá funcionando con su comportamiento habitual.
+* Adición de una condición en _SearchFragment_ que impida que se carguen datos defectuosos en la base de datos, es decir, datos vacíos recuperados al realizar la petición a la API remota. De esta forma, aunque no se recupere nada, no se introducirá a la base de datos, y se devolverá a la vista la información sobre las frutas que exista en base de datos de manera normal, con lo que la aplicación seguirá funcionando con su comportamiento habitual.
 
 ## Frutición 1.0.2
 * Se han añadido nuevos reajustes para la accesibilidad, como cambiar determinados Strings o añadir textos alternativos.
