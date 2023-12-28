@@ -583,4 +583,16 @@ Con el uso del _DataMapper_ ese tiempo se reduce por debajo de 1 milisegundo en 
 * Se ha cambiado DetailFragment para que incluya un _ScrollView_ a fin de solventar el problema de la superposición de elementos. 
 Con una pantalla de 6.0" todos los elementos deberían de aparecer de forma normal, pero con una pantalla de menor tamaño muchos elementos de la pantalla no aparecían ya que no se reescalaban correctamente (probado en dispositivos físicos y en AVD _Pixel 3_ de 5,5"). Con la adición de un _ScrollView_ los elementos siguen sin reescalar, pero el usuario tiene acceso a ellos igualmente al deslizar la pantalla en vertical.
 
+## Frutición 1.0.3
+* Se han añadido nuevos reajustes para la accesibilidad, como cambiar determinados Strings o añadir textos alternativos.
+
+* Se ha cambiado ProfileFragment para que incluya un _ScrollView_ a fin de solventar el problema de la superposición de elementos. 
+Con una pantalla de 6.0" todos los elementos deberían de aparecer de forma normal, pero con una pantalla de menor tamaño muchos elementos de la pantalla no aparecían ya que no se reescalaban correctamente (probado en dispositivos físicos y en AVD _Pixel 3_ de 5,5"). Con la adición de un _ScrollView_ los elementos siguen sin reescalar, pero el usuario tiene acceso a ellos igualmente al deslizar la pantalla en vertical.
+
+* Se ha cambiado DailyIntakeFragment para que incluya un _ScrollView_ a fin de solventar el problema de la superposición de elementos. 
+Con una pantalla de 6.0" todos los elementos deberían de aparecer de forma normal, pero con una pantalla de menor tamaño muchos elementos de la pantalla no aparecían ya que no se reescalaban correctamente (probado en dispositivos físicos y en AVD _Pixel 3_ de 5,5"). Con la adición de un _ScrollView_ los elementos siguen sin reescalar, pero el usuario tiene acceso a ellos igualmente al deslizar la pantalla en vertical.
+
+* Se ha cambiado WeeklyIntakeFragment para que incluya un _ScrollView_ a fin de solventar el problema de la superposición de elementos. 
+Con una pantalla de 6.0" todos los elementos deberían de aparecer de forma normal, pero con una pantalla de menor tamaño muchos elementos de la pantalla no aparecían ya que no se reescalaban correctamente (probado en dispositivos físicos y en AVD _Pixel 3_ de 5,5"). Con la adición de un _ScrollView_ los elementos siguen sin reescalar, pero el usuario tiene acceso a ellos igualmente al deslizar la pantalla en vertical.
+
 [⬆️ Volver al índice](https://github.com/AdrianUEx/Fruticion2.0/wiki/PropuestaProyectoASEE_23%E2%80%9024#%C3%ADndice)
