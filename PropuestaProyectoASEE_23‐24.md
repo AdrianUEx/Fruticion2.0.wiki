@@ -609,4 +609,13 @@ Con una pantalla de 6.0" todos los elementos deberían de aparecer de forma norm
 * Se ha cambiado EditProfileFragment para que incluya un _ScrollView_ a fin de solventar el problema de la superposición de elementos. 
 Con una pantalla de 6.0" todos los elementos deberían de aparecer de forma normal, pero con una pantalla de menor tamaño muchos elementos de la pantalla no aparecían ya que no se reescalaban correctamente (probado en dispositivos físicos y en AVD _Pixel 3_ de 5,5"). Con la adición de un _ScrollView_ los elementos siguen sin reescalar, pero el usuario tiene acceso a ellos igualmente al deslizar la pantalla en vertical.
 
+## Frutición 1.0.5
+* Mejoras de accesibilidad a lo largo de la aplicación siguiendo las directrices recomendadas por _Material Design_.
+
+* Adición de un nuevo permiso en _AndroidManifest.xml_
+
+* Retoque del botón de Favoritos
+
+* Modificación e inclusión de strings en _strings.xml_
+
 [⬆️ Volver al índice](https://github.com/AdrianUEx/Fruticion2.0/wiki/PropuestaProyectoASEE_23%E2%80%9024#%C3%ADndice)
