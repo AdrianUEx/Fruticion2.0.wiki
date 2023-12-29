@@ -619,4 +619,8 @@ Con una pantalla de 6.0" todos los elementos deberían de aparecer de forma norm
 
 * Modificación e inclusión de strings en _strings.xml_
 
+En este parche se ha retocado ampliamente el apartado de las vistas para que la aplicación soporte aumentos de tamaño de fuente y de elementos de manera determinada por el dispositivo, mientras se conserva la capacidad de adaptación a diferentes tamaños de pantalla.
+
+De igual forma, se han realizado reajustes para que también funcione la opción "Autocompletar" del dispositivo.
+
 [⬆️ Volver al índice](https://github.com/AdrianUEx/Fruticion2.0/wiki/PropuestaProyectoASEE_23%E2%80%9024#%C3%ADndice)
