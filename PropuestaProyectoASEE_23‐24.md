@@ -623,4 +623,9 @@ En este parche se ha retocado ampliamente el apartado de las vistas para que la 
 
 De igual forma, se han realizado reajustes para que también funcione la opción "Autocompletar" del dispositivo.
 
+## Frutición 1.0.6
+* Múltiples retoques en _strings.xml_ y la carpeta _drawables_.
+
+* Añadido _ScrollView_ en _LoginActivity_ y _RegisterActivity_ para resolver el problema del reescalado de letra y elementos.
+
 [⬆️ Volver al índice](https://github.com/AdrianUEx/Fruticion2.0/wiki/PropuestaProyectoASEE_23%E2%80%9024#%C3%ADndice)
