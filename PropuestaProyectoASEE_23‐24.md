@@ -20,6 +20,7 @@
   * [Frutición 1.0.3](https://github.com/AdrianUEx/Fruticion2.0/wiki/PropuestaProyectoASEE_23%E2%80%9024#frutici%C3%B3n-103)
   * [Frutición 1.0.4](https://github.com/AdrianUEx/Fruticion2.0/wiki/PropuestaProyectoASEE_23%E2%80%9024#frutici%C3%B3n-104)
   * [Frutición 1.0.5](https://github.com/AdrianUEx/Fruticion2.0/wiki/PropuestaProyectoASEE_23%E2%80%9024#frutici%C3%B3n-105)
+  * [Frutición 1.0.6](https://github.com/AdrianUEx/Fruticion2.0/wiki/PropuestaProyectoASEE_23%E2%80%9024#frutici%C3%B3n-106)
 
 # Descripción de la idea 
 
