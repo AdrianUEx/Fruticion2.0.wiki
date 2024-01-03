@@ -641,6 +641,8 @@ De igual forma, se han realizado reajustes para que también funcione la opción
 
 * Añadido un nuevo método de inserción de ingesta para que _DailyIntake_ y _WeeklyIntake_ tengan exactamente los mismos valores insertados en sus elementos.
 
+### Problema del borrado automático
+
 El borrado automático de frutas diarias y semanales se gestionaba anteriormente de la siguiente manera: primero se borraban las frutas diarias, delegando en la base de datos la comprobación de las fechas para el borrado. Después, se obtenían los parámetros necesarios para la comprobación programática del número de la semana para el borrado semanal, sin delegarlo a la base de datos.
 
 Ninguno de los dos borrados se realizaba correctamente debido a dos factores independientes para cada caso:
@@ -650,6 +652,7 @@ La solución para esto fue realizar previamente la comprobación de forma progra
 
 * Para _WeeklyIntake_, el problema residía en la comprobación de la semana del año. Cuando se cambia de año, la semana anterior es la 52, mientras que la nueva semana es 0 ó 1, dependiendo de si la semana comienza en lunes o no, según el paquete _java.time_. Añadiendo una condición extra con una OR que comprobase si la semana actual era la 1 y la semana anterior fuera la 52 se solucionó el problema.
 
+### Adición de _DailyIntakeBuffer_
 _DailyIntakeBuffer_ se encarga de mantener en tiempo de ejecución las frutas diarias del usuario, sin su aporte nutricional (por el momento).
 Esto se realiza de forma muy parecida a como lo hace _FruitDetailDataMapper_: en _DailyIntakeViewModel_ se comprueba si el buffer está cargado, y si no lo está, se recuperan las frutas de la base de datos y se añaden también al buffer. En el resto de accesos a _IntakeFragment_ se obtienen las frutas desde el buffer.
 
