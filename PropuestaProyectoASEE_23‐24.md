@@ -21,6 +21,7 @@
   * [Frutición 1.0.4](https://github.com/AdrianUEx/Fruticion2.0/wiki/PropuestaProyectoASEE_23%E2%80%9024#frutici%C3%B3n-104)
   * [Frutición 1.0.5](https://github.com/AdrianUEx/Fruticion2.0/wiki/PropuestaProyectoASEE_23%E2%80%9024#frutici%C3%B3n-105)
   * [Frutición 1.0.6](https://github.com/AdrianUEx/Fruticion2.0/wiki/PropuestaProyectoASEE_23%E2%80%9024#frutici%C3%B3n-106)
+  * [Frutición 1.0.7](https://github.com/AdrianUEx/Fruticion2.0/wiki/PropuestaProyectoASEE_23%E2%80%9024#frutici%C3%B3n-107)
 
 # Descripción de la idea 
 
@@ -628,5 +629,31 @@ De igual forma, se han realizado reajustes para que también funcione la opción
 * Múltiples retoques en _strings.xml_ y la carpeta _drawables_.
 
 * Añadido _ScrollView_ en _LoginActivity_ y _RegisterActivity_ para resolver el problema del reescalado de letra y elementos.
+
+## Frutición 1.0.7
+* Corregido problema del borrado automático de frutas diarias y semanales, ya que no reconocía bien las fechas al cambiar de año.
+
+* Añadido _DailyIntakeBuffer_ para guardar la lista de frutas diarias en tiempo de ejecución.
+
+* Añadido _DailyIntakeBuffer_ al contenedor de dependencias _AppContainer_ para que se inicialice al arrancar la aplicación.
+
+* Cambios estéticos menores al código.
+
+* Añadido un nuevo método de inserción de ingesta para que _DailyIntake_ y _WeeklyIntake_ tengan exactamente los mismos valores insertados en sus elementos.
+
+El borrado automático de frutas diarias y semanales se gestionaba anteriormente de la siguiente manera: primero se borraban las frutas diarias, delegando en la base de datos la comprobación de las fechas para el borrado. Después, se obtenían los parámetros necesarios para la comprobación programática del número de la semana para el borrado semanal, sin delegarlo a la base de datos.
+
+Ninguno de los dos borrados se realizaba correctamente debido a dos factores independientes para cada caso:
+* Para _DailyIntake_, el problema consistía en que la propia base de datos interpretaba las fechas del nuevo año como fechas menores a la del año anterior, por lo que no se borraban. Esto probablemente tiene causa en que la base de datos solo se fija en el día y el mes de la fecha y no en el año, según parecen indicar las pruebas realizadas.
+
+La solución para esto fue realizar previamente la comprobación de forma programática al igual que se hacía con _WeeklyIntake_, ya que se comprobó que esta comparación se realizaba correctamente independientemente del formato de la fecha, según las pruebas llevadas a cabo (el formato de fecha por defecto de la base de datos y el formato español de fechas no es el mismo).
+
+* Para _WeeklyIntake_, el problema residía en la comprobación de la semana del año. Cuando se cambia de año, la semana anterior es la 52, mientras que la nueva semana es 0 ó 1, dependiendo de si la semana comienza en lunes o no, según el paquete _java.time_. Añadiendo una condición extra con una OR que comprobase si la semana actual era la 1 y la semana anterior fuera la 52 se solucionó el problema.
+
+_DailyIntakeBuffer_ se encarga de mantener en tiempo de ejecución las frutas diarias del usuario, sin su aporte nutricional (por el momento).
+Esto se realiza de forma muy parecida a como lo hace _FruitDetailDataMapper_: en _DailyIntakeViewModel_ se comprueba si el buffer está cargado, y si no lo está, se recuperan las frutas de la base de datos y se añaden también al buffer. En el resto de accesos a _IntakeFragment_ se obtienen las frutas desde el buffer.
+
+A la hora de añadir una nueva fruta a la ingesta, se hace naturalmente desde _DetailFragment_, por tanto, a la hora de añadir una nueva fruta a la tabla desde _DetailViewModel_ también se añade al buffer.
+
 
 [⬆️ Volver al índice](https://github.com/AdrianUEx/Fruticion2.0/wiki/PropuestaProyectoASEE_23%E2%80%9024#%C3%ADndice)
