@@ -569,6 +569,8 @@ Después de superar con éxito ASEE con una nota de 9 en el proyecto, se puede d
 
 A partir de aquí, el objetivo es seguir experimentando con la aplicación realizando cambios e incorporando nuevos elementos por el hecho de aprender más y consolidar conocimientos adquiridos durante el desarrollo de la asignatura.
 
+[⬆️ Volver al índice](https://github.com/AdrianUEx/Fruticion2.0/wiki/PropuestaProyectoASEE_23%E2%80%9024#%C3%ADndice)
+
 ## Frutición 1.0.1
 En esta versión se ha implementado _FruitDetailDataMapper_, un _DataMapper_ para guardar las frutas que se seleccionan en la pantalla Home y de Favoritos para acceder a sus detalles. De esta forma se ha modificado el código del _DetailViewModel_ para que busque primero en el _DataMapper_ en lugar de en la base de datos.
 
@@ -585,11 +587,15 @@ Con el uso del _DataMapper_ ese tiempo se reduce por debajo de 1 milisegundo en 
 
 * Adición de una condición en _SearchFragment_ que impida que se carguen datos defectuosos en la base de datos, es decir, datos vacíos recuperados al realizar la petición a la API remota. De esta forma, aunque no se recupere nada, no se introducirá a la base de datos, y se devolverá a la vista la información sobre las frutas que exista en base de datos de manera normal, con lo que la aplicación seguirá funcionando con su comportamiento habitual.
 
+[⬆️ Volver al índice](https://github.com/AdrianUEx/Fruticion2.0/wiki/PropuestaProyectoASEE_23%E2%80%9024#%C3%ADndice)
+
 ## Frutición 1.0.2
 * Se han añadido nuevos reajustes para la accesibilidad, como cambiar determinados Strings o añadir textos alternativos.
 
 * Se ha cambiado DetailFragment para que incluya un _ScrollView_ a fin de solventar el problema de la superposición de elementos. 
 Con una pantalla de 6.0" todos los elementos deberían de aparecer de forma normal, pero con una pantalla de menor tamaño muchos elementos de la pantalla no aparecían ya que no se reescalaban correctamente (probado en dispositivos físicos y en AVD _Pixel 3_ de 5,5"). Con la adición de un _ScrollView_ los elementos siguen sin reescalar, pero el usuario tiene acceso a ellos igualmente al deslizar la pantalla en vertical.
+
+[⬆️ Volver al índice](https://github.com/AdrianUEx/Fruticion2.0/wiki/PropuestaProyectoASEE_23%E2%80%9024#%C3%ADndice)
 
 ## Frutición 1.0.3
 * Se han añadido nuevos reajustes para la accesibilidad, como cambiar determinados Strings o añadir textos alternativos.
@@ -603,6 +609,8 @@ Con una pantalla de 6.0" todos los elementos deberían de aparecer de forma norm
 * Se ha cambiado WeeklyIntakeFragment para que incluya un _ScrollView_ a fin de solventar el problema de la superposición de elementos. 
 Con una pantalla de 6.0" todos los elementos deberían de aparecer de forma normal, pero con una pantalla de menor tamaño muchos elementos de la pantalla no aparecían ya que no se reescalaban correctamente (probado en dispositivos físicos y en AVD _Pixel 3_ de 5,5"). Con la adición de un _ScrollView_ los elementos siguen sin reescalar, pero el usuario tiene acceso a ellos igualmente al deslizar la pantalla en vertical.
 
+[⬆️ Volver al índice](https://github.com/AdrianUEx/Fruticion2.0/wiki/PropuestaProyectoASEE_23%E2%80%9024#%C3%ADndice)
+
 ## Frutición 1.0.4
 * Se han añadido nuevos reajustes para la accesibilidad, como cambiar determinados Strings, añadir textos alternativos o modificar las propiedades de algunos campos.
 
@@ -611,6 +619,8 @@ Con una pantalla de 6.0" todos los elementos deberían de aparecer de forma norm
 
 * Se ha cambiado EditProfileFragment para que incluya un _ScrollView_ a fin de solventar el problema de la superposición de elementos. 
 Con una pantalla de 6.0" todos los elementos deberían de aparecer de forma normal, pero con una pantalla de menor tamaño muchos elementos de la pantalla no aparecían ya que no se reescalaban correctamente (probado en dispositivos físicos y en AVD _Pixel 3_ de 5,5"). Con la adición de un _ScrollView_ los elementos siguen sin reescalar, pero el usuario tiene acceso a ellos igualmente al deslizar la pantalla en vertical.
+
+[⬆️ Volver al índice](https://github.com/AdrianUEx/Fruticion2.0/wiki/PropuestaProyectoASEE_23%E2%80%9024#%C3%ADndice)
 
 ## Frutición 1.0.5
 * Mejoras de accesibilidad a lo largo de la aplicación siguiendo las directrices recomendadas por _Material Design_.
@@ -625,10 +635,14 @@ En este parche se ha retocado ampliamente el apartado de las vistas para que la 
 
 De igual forma, se han realizado reajustes para que también funcione la opción "Autocompletar" del dispositivo.
 
+[⬆️ Volver al índice](https://github.com/AdrianUEx/Fruticion2.0/wiki/PropuestaProyectoASEE_23%E2%80%9024#%C3%ADndice)
+
 ## Frutición 1.0.6
 * Múltiples retoques en _strings.xml_ y la carpeta _drawables_.
 
 * Añadido _ScrollView_ en _LoginActivity_ y _RegisterActivity_ para resolver el problema del reescalado de letra y elementos.
+
+[⬆️ Volver al índice](https://github.com/AdrianUEx/Fruticion2.0/wiki/PropuestaProyectoASEE_23%E2%80%9024#%C3%ADndice)
 
 ## Frutición 1.0.7
 * Corregido problema del borrado automático de frutas diarias y semanales, ya que no reconocía bien las fechas al cambiar de año.
@@ -640,6 +654,8 @@ De igual forma, se han realizado reajustes para que también funcione la opción
 * Cambios estéticos menores al código.
 
 * Añadido un nuevo método de inserción de ingesta para que _DailyIntake_ y _WeeklyIntake_ tengan exactamente los mismos valores insertados en sus elementos.
+
+[⬆️ Volver al índice](https://github.com/AdrianUEx/Fruticion2.0/wiki/PropuestaProyectoASEE_23%E2%80%9024#%C3%ADndice)
 
 ### Problema del borrado automático
 
