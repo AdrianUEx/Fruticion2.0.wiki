@@ -676,6 +676,8 @@ Esto se realiza de forma muy parecida a como lo hace _FruitDetailDataMapper_: en
 
 A la hora de añadir una nueva fruta a la ingesta, se hace naturalmente desde _DetailFragment_, por tanto, a la hora de añadir una nueva fruta a la tabla desde _DetailViewModel_ también se añade al buffer.
 
+[⬆️ Volver al índice](https://github.com/AdrianUEx/Fruticion2.0/wiki/PropuestaProyectoASEE_23%E2%80%9024#%C3%ADndice)
+
 ## Frutición 1.0.8
 * Añadido acumulador de datos nutricionales totales de las frutas diarias en _DailyIntakeBuffer_.
 
@@ -707,6 +709,11 @@ Con estos cambios la aplicación funcionó correctamente en todas sus pruebas, c
 
 En principio se planea introducir las mismas mejoras para _WeeklyIntake_ en el siguiente parche.
 
+[⬆️ Volver al índice](https://github.com/AdrianUEx/Fruticion2.0/wiki/PropuestaProyectoASEE_23%E2%80%9024#%C3%ADndice)
+
 ## Frutición 1.0.9
+* Creado _WeeklyIntakeBuffer_ para llevar a cabo con la ingesta semanal las mismas funciones llevadas a cabo por _DailyIntakeBuffer_ implementadas en los parches [1.0.7](https://github.com/AdrianUEx/Fruticion2.0/wiki/PropuestaProyectoASEE_23%E2%80%9024#frutici%C3%B3n-107) y [1.0.8](https://github.com/AdrianUEx/Fruticion2.0/wiki/PropuestaProyectoASEE_23%E2%80%9024#frutici%C3%B3n-108) para la ingesta diaria.
+
+Se han realizado los mismos cambios llevados a cabo en las versiones [1.0.7](https://github.com/AdrianUEx/Fruticion2.0/wiki/PropuestaProyectoASEE_23%E2%80%9024#frutici%C3%B3n-107) y [1.0.8](https://github.com/AdrianUEx/Fruticion2.0/wiki/PropuestaProyectoASEE_23%E2%80%9024#frutici%C3%B3n-108) pero para la ingesta semanal dada la enorme similitud entre ambas pantallas.
 
 [⬆️ Volver al índice](https://github.com/AdrianUEx/Fruticion2.0/wiki/PropuestaProyectoASEE_23%E2%80%9024#%C3%ADndice)
