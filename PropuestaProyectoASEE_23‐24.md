@@ -22,6 +22,7 @@
   * [Frutición 1.0.5](https://github.com/AdrianUEx/Fruticion2.0/wiki/PropuestaProyectoASEE_23%E2%80%9024#frutici%C3%B3n-105)
   * [Frutición 1.0.6](https://github.com/AdrianUEx/Fruticion2.0/wiki/PropuestaProyectoASEE_23%E2%80%9024#frutici%C3%B3n-106)
   * [Frutición 1.0.7](https://github.com/AdrianUEx/Fruticion2.0/wiki/PropuestaProyectoASEE_23%E2%80%9024#frutici%C3%B3n-107)
+  * [Frutición 1.0.8](https://github.com/AdrianUEx/Fruticion2.0/wiki/PropuestaProyectoASEE_23%E2%80%9024#frutici%C3%B3n-108)
 
 # Descripción de la idea 
 
@@ -674,5 +675,37 @@ Esto se realiza de forma muy parecida a como lo hace _FruitDetailDataMapper_: en
 
 A la hora de añadir una nueva fruta a la ingesta, se hace naturalmente desde _DetailFragment_, por tanto, a la hora de añadir una nueva fruta a la tabla desde _DetailViewModel_ también se añade al buffer.
 
+## Frutición 1.0.8
+* Añadido acumulador de datos nutricionales totales de las frutas diarias en _DailyIntakeBuffer_.
+
+* Modificado _DailyIntakeViewModel_ para disponer de un _LiveData_ observable para almacenar la información nutricional actualizada.
+
+* Añadido _Observer_ en _DailyIntakeFragment_ para observar el _LiveData_ anterior.
+
+### Objetivo y utilidad del acumulador
+Al igual que con la lista, el acumulador busca disponer de una copia actualizada de los datos nutricionales de las frutas diarias en memoria en tiempo de ejecución.
+
+Anteriormente la operación de mostrado de estos datos era altamente ineficiente, ya que cada vez que el usuario se desplazaba a _DailyIntakeFragment_ se realizaba una petición contra la base de datos para recuperar la lista de frutas diarias del usuario, y luego esa lista se recorría de principio a fin calculando el sumatorio de los nutrientes para, finalmente, mostrarlos por pantalla.
+
+Todo este proceso es simple pero ineficiente, debido a las múltiples llamadas a base de datos y el recorrido de una lista de tamaño desconocido cada vez que el usuario simplemente se desplaza a la pantalla de ingesta diaria. Con el parche anterior se resolvió el problema de las llamadas a base de datos para obtener la lista entera de frutas, limitándose a realizar una única llamada para cargar la lista entera al principio, y el resto de operaciones se lleva a cabo con la lista de frutas existente en tiempo de ejecución, a excepción de la inserción de nuevas frutas, donde se recuperan los datos de una fruta desde BD para cargarlos en la lista.
+Aunque se sigue realizando una llamada a base de datos igual que en la versión 1.0.6, esta llamada es menos costosa que la extracción de la lista entera, pero si el usuario no realiza ninguna nueva inserción, no se realiza tampoco ninguna petición, mientras que en la **versión anterior** [1.0.6](https://github.com/AdrianUEx/Fruticion2.0/wiki/PropuestaProyectoASEE_23%E2%80%9024#frutici%C3%B3n-106) se hacía **siempre**.
+
+Con la adición del acumulador ya no hay que realizar el recorrido de la lista siempre que se quieren cargar los datos en pantalla, sino que se calculan una vez la primera que se accede a la pantalla y el resto del tiempo se consultan sin volver a realizar el recorrido. 
+En la actualización de la lista no se vuelve a realizar el recorrido entero de nuevo, sino que simplemente se toma el total anterior y se le suman los datos nutricionales de la nueva fruta insertada.
+
+Este uso del acumulador presenta una ventaja adicional y es que se libera al _Fragment_ de tener que obtener y procesar los datos, de manera que simplemente se limita a formatearlos y mostrarlos, ya que le vienen otorgados desde el _ViewModel_, con lo que se aumenta la separación de responsabilidades además de mejorar el rendimiento general de la aplicación.
+
+### Problemas de mostrado y solución adoptada
+Al principio todas estas operaciones se implementaron de forma manual de manera correcta y efectiva, pero se encontró que por algún motivo la operación de cálculo y su posterior muestra eran demasiado lentas la primera vez que el usuario accedía a la pantalla, provocando que los datos apareciesen con los valores por defecto (0,00) en lugar de los datos correctos, mientras que al cambiar de pantalla y volver ya siempre funcionaba correctamente como se esperaba.
+
+Se intentó solucionar probando múltiples combinaciones de invocaciones para tratar de reducir el tiempo de cálculo y que los datos estuvieran disponibles antes de que se cargasen las vistas de la pantalla. Ninguna combinación funcionó.
+
+Como último intento, se extrajo la operación de muestra de datos del _onChanged()_ del _Observer_ de la lista de frutas y se incluyó en su propio _Observer_. Para esto hubo que incluir un _LiveData_ en _DailyIntakeViewModel_ para guardar esta información y cerciorarse de actualizarlo correctamente de manera muy similar a como se hace con el _LiveData_ de la lista de frutas.
+
+Con estos cambios la aplicación funcionó correctamente en todas sus pruebas, con lo que además se aseguró que la aplicación seguía cumpliendo con la dirección de dependencias de datos de su arquitectura.
+
+En principio se planea introducir las mismas mejoras para _WeeklyIntake_ en el siguiente parche.
+
+## Frutición 1.0.9
 
 [⬆️ Volver al índice](https://github.com/AdrianUEx/Fruticion2.0/wiki/PropuestaProyectoASEE_23%E2%80%9024#%C3%ADndice)
