@@ -24,6 +24,7 @@
   * [Frutición 1.0.7](https://github.com/AdrianUEx/Fruticion2.0/wiki/PropuestaProyectoASEE_23%E2%80%9024#frutici%C3%B3n-107)
   * [Frutición 1.0.8](https://github.com/AdrianUEx/Fruticion2.0/wiki/PropuestaProyectoASEE_23%E2%80%9024#frutici%C3%B3n-108)
   * [Frutición 1.0.9](https://github.com/AdrianUEx/Fruticion2.0/wiki/PropuestaProyectoASEE_23%E2%80%9024#frutici%C3%B3n-109)
+  * [Frutición 1.0.10](https://github.com/AdrianUEx/Fruticion2.0/wiki/PropuestaProyectoASEE_23%E2%80%9024#frutici%C3%B3n-109)
 
 # Descripción de la idea 
 
@@ -715,5 +716,14 @@ En principio se planea introducir las mismas mejoras para _WeeklyIntake_ en el s
 * Creado _WeeklyIntakeBuffer_ para llevar a cabo con la ingesta semanal las mismas funciones llevadas a cabo por _DailyIntakeBuffer_ implementadas en los parches [1.0.7](https://github.com/AdrianUEx/Fruticion2.0/wiki/PropuestaProyectoASEE_23%E2%80%9024#frutici%C3%B3n-107) y [1.0.8](https://github.com/AdrianUEx/Fruticion2.0/wiki/PropuestaProyectoASEE_23%E2%80%9024#frutici%C3%B3n-108) para la ingesta diaria.
 
 Se han realizado los mismos cambios llevados a cabo en las versiones [1.0.7](https://github.com/AdrianUEx/Fruticion2.0/wiki/PropuestaProyectoASEE_23%E2%80%9024#frutici%C3%B3n-107) y [1.0.8](https://github.com/AdrianUEx/Fruticion2.0/wiki/PropuestaProyectoASEE_23%E2%80%9024#frutici%C3%B3n-108) pero para la ingesta semanal dada la enorme similitud entre ambas pantallas.
+
+[⬆️ Volver al índice](https://github.com/AdrianUEx/Fruticion2.0/wiki/PropuestaProyectoASEE_23%E2%80%9024#%C3%ADndice)
+
+## Frutición 1.0.10
+* Añadido botón de visibilidad de contraseña en _LoginActivity_.
+
+* Limpiado código de _DailyIntakeFragment_ y _WeeklyIntakeFragment_ de la versión anterior.
+
+Se probó el comportamiento de la [versión 1.0.9](https://github.com/AdrianUEx/Fruticion2.0/wiki/PropuestaProyectoASEE_23%E2%80%9024#frutici%C3%B3n-109) en dispositivos físicos con tamaño de letra ampliado y pantalla de 5,5". La prueba fue satisfactoria, por lo que se ha eliminado el código que permitiría revertir los cambios fácilmente.
 
 [⬆️ Volver al índice](https://github.com/AdrianUEx/Fruticion2.0/wiki/PropuestaProyectoASEE_23%E2%80%9024#%C3%ADndice)
