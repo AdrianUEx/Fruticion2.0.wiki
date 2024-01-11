@@ -732,10 +732,18 @@ Se probó el comportamiento de la [versión 1.0.9](https://github.com/AdrianUEx/
 ## Frutición 1.0.11
 * Añadidas muchas imágenes concretas de frutas.
 
-* Modificado constructor de FruitImagesMap para que admita las imágenes nuevas.
+* Modificado constructor de _FruitImagesMap_ para que admita las imágenes nuevas.
 
-* Modificado DetailFragment para que use el nombre de la fruta en lugar de su orden.
+* Modificado _DetailFragment_ para que use el nombre de la fruta en lugar de su orden.
 
-* Añadidos Strings para mostrar la información adecuada del [kiwi].
+* Modificado _DetailFragment_ para que muestre información distinta cuando la fruta es el [kiwi](https://github.com/AdrianUEx/Fruticion2.0/wiki/PropuestaProyectoASEE_23%E2%80%9024#informaci%C3%B3n-err%C3%B3nea-sobre-el-kiwi).
+
+* Añadidos Strings para mostrar la información adecuada del [kiwi](https://github.com/AdrianUEx/Fruticion2.0/wiki/PropuestaProyectoASEE_23%E2%80%9024#informaci%C3%B3n-err%C3%B3nea-sobre-el-kiwi).
+
+En este parche se han añadido muchas frutas para que la imagen de la fruta corresponda exactamente con la fruta mostrada, en lugar de ser una imagen orientativa según el orden de la fruta.
+
+También se han añadido los strings necesarios para mostrar dicha información sobre el kiwi.
+
+Para mostrar esta información ha sido necesario implementar un _if-else_ sencillo que permitiese discernir cuando la fruta mostrada era el kiwi y mostrar la información adecuada.
 
 [⬆️ Volver al índice](https://github.com/AdrianUEx/Fruticion2.0/wiki/PropuestaProyectoASEE_23%E2%80%9024#%C3%ADndice)
