@@ -25,6 +25,7 @@
   * [Frutición 1.0.8](https://github.com/AdrianUEx/Fruticion2.0/wiki/PropuestaProyectoASEE_23%E2%80%9024#frutici%C3%B3n-108)
   * [Frutición 1.0.9](https://github.com/AdrianUEx/Fruticion2.0/wiki/PropuestaProyectoASEE_23%E2%80%9024#frutici%C3%B3n-109)
   * [Frutición 1.0.10](https://github.com/AdrianUEx/Fruticion2.0/wiki/PropuestaProyectoASEE_23%E2%80%9024#frutici%C3%B3n-1010)
+  * [Frutición 1.0.11](https://github.com/AdrianUEx/Fruticion2.0/wiki/PropuestaProyectoASEE_23%E2%80%9024#frutici%C3%B3n-1011)
 
 # Descripción de la idea 
 
@@ -725,5 +726,16 @@ Se han realizado los mismos cambios llevados a cabo en las versiones [1.0.7](htt
 * Limpiado código de _DailyIntakeFragment_ y _WeeklyIntakeFragment_ de la versión anterior.
 
 Se probó el comportamiento de la [versión 1.0.9](https://github.com/AdrianUEx/Fruticion2.0/wiki/PropuestaProyectoASEE_23%E2%80%9024#frutici%C3%B3n-109) en dispositivos físicos con tamaño de letra ampliado y pantalla de 5,5". La prueba fue satisfactoria, por lo que se ha eliminado el código que permitiría revertir los cambios fácilmente.
+
+[⬆️ Volver al índice](https://github.com/AdrianUEx/Fruticion2.0/wiki/PropuestaProyectoASEE_23%E2%80%9024#%C3%ADndice)
+
+## Frutición 1.0.11
+* Añadidas muchas imágenes concretas de frutas.
+
+* Modificado constructor de FruitImagesMap para que admita las imágenes nuevas.
+
+* Modificado DetailFragment para que use el nombre de la fruta en lugar de su orden.
+
+* Añadidos Strings para mostrar la información adecuada del [kiwi].
 
 [⬆️ Volver al índice](https://github.com/AdrianUEx/Fruticion2.0/wiki/PropuestaProyectoASEE_23%E2%80%9024#%C3%ADndice)
