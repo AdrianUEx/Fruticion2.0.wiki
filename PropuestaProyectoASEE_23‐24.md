@@ -541,6 +541,13 @@ Volviendo brevemente a las listas de _RecyclerView_, hemos tenido cuidado de opt
 
 Por último, nuestra aplicación está disponible en su versión actual (Diciembre de 2023) en **dos idiomas**: español e inglés. Si el usuario cambia el idioma de su dispositivo, la aplicación se readaptará automáticamente a dicho idioma (si está soportado).
 
+## Confusión con la pitahaya (fruta del dragón)
+En la API de fruityvice se emplean dos frutas que son la misma realmente: la pitahaya y la fruta del dragón (_dragonfruit_). La pitahaya es una fruta de Centroamérica que crece en los cactus. Tiene un exterior amarillo o rosado (generalmente rosado) con un interior rosado o blanco.
+
+El problema es que se confunde con la pitaya. La pitaya es igual que la pitahaya, con la diferencia de que su exterior es ligeramente distinto, y que pertenecen a dos géneros diferentes, a pesar de ser frutas de la misma familia. 
+
+Debido a toda esta similitud, la gran mayoría de personas y de sitios web confunden ambas, llegando incluso a afirmar que es la misma fruta, y por tanto, encontrar imágenes distintas es prácticamente imposible. Esto ha provocado que se haya tomado la decisión de incluir en la fruta _pitahaya_ la foto de una pitahaya de un color y en la fruta _dragonfruit_ utilizar otra foto de una pitahaya con el interior de color distinto.
+
 [⬆️ Volver al índice](https://github.com/AdrianUEx/Fruticion2.0/wiki/PropuestaProyectoASEE_23%E2%80%9024#%C3%ADndice)
 
 # Arquitectura base de la aplicación
